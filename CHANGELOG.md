@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), versions follow [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- CI runs on Python 3.12: Python 3.9 is no longer available on the GitHub runner.
+
 ## [0.1.0] - 2026-10-07
 
 First tagged release. Latest changes:
