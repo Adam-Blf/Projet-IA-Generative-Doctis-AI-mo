@@ -6,6 +6,6 @@ google-generativeai
 python-dotenv
 requests
 transformers>=4.39.0
-huggingface-hub>=0.20.0
+huggingface-hub>=2.8.0
 flask-cors
 gunicorn
